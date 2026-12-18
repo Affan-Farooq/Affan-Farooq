@@ -70,6 +70,7 @@
 
 ## Connect with Me
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/affanfarooq/) &nbsp;
+[![Portfolio](https://img.shields.io/badge/-Portfolio-915EFF?style=flat-square&logo=googlechrome&logoColor=white)](https://affanfarooq.dev/) &nbsp;
 
 ## Miscellaneous
 <div>
